@@ -28,7 +28,7 @@ runs:
   steps:
     - name: Set up PowerShell
       id: pwsh
-      uses: vhco-pro/setup-pwsh-action@27d0a8186cb5695302dd5879f4105f3993884fdf # v0.1.1
+      uses: vhco-pro/setup-pwsh-action@3e3fd9ceab90348a476a85569c7e57473c61559a # v0.1.2
     - name: Run the PowerShell checks
       shell: pwsh
       env:
